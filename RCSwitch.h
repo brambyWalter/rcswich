@@ -97,6 +97,7 @@ class RCSwitch {
     void enableTransmit(int nTransmitterPin);
     void disableTransmit();
     void setPulseLength(int nPulseLength);
+    void setSyncFactorFirst(bool syncFactorFirst);
     void setRepeatTransmit(int nRepeatTransmit);
     #if not defined( RCSwitchDisableReceiving )
     void setReceiveTolerance(int nPercent);
@@ -162,6 +163,7 @@ class RCSwitch {
     #endif
     int nTransmitterPin;
     int nRepeatTransmit;
+    bool syncFactorFirst = false;
     
     Protocol protocol;
 
